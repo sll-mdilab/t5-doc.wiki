@@ -35,6 +35,6 @@ Check out (clone) the project with git:
     git clone git@github.com:ihe-labb/t5.git
 
 ## Import the project into Eclipse
-In Eclipse, click _File -> Import_ and select _Gradle -> Gradle project_
-
-Then, point out the directory which you cloned before using git (most likely called _t5_).
+* In Eclipse, click _File -> Import_ and select _Gradle -> Gradle project_
+* Point out the directory which you cloned before using git (most likely called _t5_).
+* Select _t5_ in the list and click _Build model_.
