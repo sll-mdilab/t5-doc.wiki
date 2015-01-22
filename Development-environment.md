@@ -1,4 +1,4 @@
 * Java Development Kit
 * Eclipse IDE
-** Gradle plugin
+ * Gradle plugin
 * Git
