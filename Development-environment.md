@@ -8,7 +8,7 @@
 
 ## Java
 
-Install the Java SDK for Java 8.
+Install the Java Development Kit for Java 8.
 
 ## Eclipse
 Install the Eclipse IDE from [the official site](https://eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr1).
@@ -27,9 +27,7 @@ We use git for source revision control and our repositories are stored on github
 
 Download the git command line tools from [git-scm](http://git-scm.com/)
 
-Set up authentication to your github account:
-
-See [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
+Set up authentication to your github account, SSH is preferred: See [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 Check out (clone) the project with git:
 
@@ -39,3 +37,4 @@ Check out (clone) the project with git:
 * In Eclipse, click _File -> Import_ and select _Gradle -> Gradle project_
 * Point out the directory which you cloned before using git (most likely called _t5_).
 * Select _t5_ in the list and click _Build model_.
+* In order to download all dependencies, right click on the project in package explorer and choose _Gradle - > Refresh All_
