@@ -17,6 +17,9 @@ Install the Eclipse IDE from [the official site](https://eclipse.org/downloads/p
 
 Gradle is a build system which also manages dependencies and downloads them automatically (mainly as jar-files). There is a gradle plugin which integrates it with the Eclipse IDE. 
 
+It can be installed inside of eclipse by going to _Help -> Install new software_ and adding the update site 
+
+    http://dist.springsource.com/release/TOOLS/gradle 
 
 ## Git
 We use git for source revision control and our repositories are stored on github. 
@@ -32,4 +35,6 @@ Check out (clone) the project with git:
     git clone git@github.com:ihe-labb/t5.git
 
 ## Import the project into Eclipse
-File -> Import -> Gradle -> Gradle project
+In Eclipse, click _File -> Import_ and select _Gradle -> Gradle project_
+
+Then, point out the directory which you cloned before using git (most likely called _t5_).
