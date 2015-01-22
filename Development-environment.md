@@ -19,7 +19,8 @@ Gradle is a build system which also manages dependencies and downloads them auto
 
 It can be installed inside of eclipse by going to _Help -> Install new software_ and adding the update site 
 
-    http://dist.springsource.com/release/TOOLS/gradle 
+    http://dist.springsource.com/release/TOOLS/gradle
+From the list, install _Gradle IDE_.
 
 ## Git
 We use git for source revision control and our repositories are stored on github. 
