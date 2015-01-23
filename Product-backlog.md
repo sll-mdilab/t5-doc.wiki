@@ -1,31 +1,33 @@
 ### Allmänt
-* Lasttest av T5 POC
-* Lösningsförslag för ett SLL-övergripande system
+- [ ] Lasttest av T5 POC
+- [ ] Lösningsförslag för ett SLL-övergripande system
 
 ### MTU - simulerad
 * Exempelfil från IHE
 * Exempelfil från leverantörer (PCD-01 transaktioner)
+* Skapa exempelprogram som implementerar DOR
 
 ### MTU - helt ny
 * Integration mot provuppställd patientmonitorsystem
 * Integration mot VPN-integrerat patientmonitorsystem
 
 ### MTU - legacy med adapter
-* Legacy-MTU: Säkra en ventilator med RS232-utgång. 
-* Legacy-MTU: Säkra/köp en ebox
+* Förslag samt POC kring hur patientidentifiering via ebox bör gå till (ex en webapp + korskopplingstabell?)
+* Legacy-MTU: Säkra en ventilator med RS232-utgång
+* Legacy-MTU: Säkra/köp en ebox. Behöver egentligen inte vara galvaniskt isolerad. 
 * Legacy-MTU: Skriv/köp drivrutin
-* POC kring patientidentifiering via ebox
 
 ### TFM-dataprocessor
 * Integrationsdokumentation. En wiki-sida/excelfil metoder hur data lämnas/hämtas - se målbildsdokument. 
 * Konfiguration av Apache Camel utifrån behov
 * Implementation av HL7v2-XML-konvertering
+* 
 
 ### TFM-databas
 * Val av db-arkitektur
 * Val av db-produkt
-* db-schema
-* impl. av db
+* Skapa databas-schema
+* Implementera databaslösningen
 
 ### Webapp
 * Skapa specifikation / wireframe 
