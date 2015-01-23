@@ -41,7 +41,9 @@ Check out (clone) the project with git:
 
 ## Building
 The program can be built in two ways:
+
 1. Automatically by Eclipse (this is by default done every time the java files are modified). Mostly sufficient during development.
+
 2. Using gradle. Run "./gradlew build" on the command-line (note that its "gradlew" instead of just "gradle" because we are using the gradle wrapper (see [this](http://www.gradle.org/docs/current/userguide/gradle_wrapper.html)) which is checked into the repository) or right click on the project in Eclipse and select _Run as - > Gradle build_ and write "build". 
 
 ## Testing
