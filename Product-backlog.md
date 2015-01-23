@@ -9,6 +9,7 @@
 * Patientidentifiering via ebox
 
 ### TFM-dataprocessor
+* Implementation av HL7v2-XML-konvertering
 
 ### TFM-databas
 * Val av db-arkitektur
