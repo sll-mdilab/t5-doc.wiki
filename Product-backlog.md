@@ -1,7 +1,8 @@
 ### Allmänt
 - [ ] Lasttest av T5 POC
-- [ ] Lösningsförslag för ett SLL-övergripande system (XDS vs mesh vs single server etc.)
-- [ ] Avstämning med GRATTIS
+- [ ] Lösningsförslag för ett SLL-övergripande T5 system (XDS vs mesh vs single server etc.)
+- [ ] Överslag på datavolym på SLL-nivå
+- [ ] Avstämning med GRATTIS och URIPA
 
 ### MTU - simulerad
 - [ ] Exempelfil från IHE
@@ -16,19 +17,20 @@
 - [ ] Förslag samt POC kring hur patientidentifiering via ebox bör gå till (ex en webapp + korskopplingstabell?)
 - [ ] Legacy-MTU: Säkra en ventilator med RS232-utgång
 - [ ] Legacy-MTU: Säkra/köp en ebox. Behöver egentligen inte vara galvaniskt isolerad. 
-- [ ] Legacy-MTU: Skriv/köp drivrutin
+- [ ] Legacy-MTU: Skriv/köp drivrutin 
+- [ ] Legacy-MTU: Kontakta Capsuletech
 
 ### TFM-dataprocessor
 - [ ] Integrationsdokumentation. En wiki-sida/excelfil metoder hur data lämnas/hämtas - se målbildsdokument
 - [ ] Camel, taknisk validering och jämförelse med andra protokoll
 - [x] Konfiguration av Apache Camel utifrån behov
 - [ ] Implementation av HL7v2-XML-konvertering
+- [ ] Valideringsschema för HL7-indata till T5
 
 ### TFM-databas
-- [ ] Val av db-arkitektur
 - [ ] Val av db-produkt
-- [ ] Skapa databas-schema
-- [ ] Implementera databaslösningen
+- [ ] Skapa konfirguerering/intrimning av databas
+- [ ] Bonus: Jämföra databasprestanda mellan db-implementationer
 
 ### Webapp
 - [ ] Skapa specifikation / wireframe 
@@ -39,16 +41,17 @@
 ### PDMS Integrationer
 - [ ] GD CS MDIP platform på plats
 - [ ] Integration mot demo-webapp på plats
-- [ ] Integration mot EK
+- [ ] Bonus: Integration mot EK
 - [ ] Monitor-integration mot HIS via PDQ
 
 ### Molnbaserad miljö
 - [ ] Sanity-check: AWS vs Azure vs DigitalOcean vs Rackspace
+- [ ] Skapa någon slags "plan" för miljön 
 - [ ] Registrera AWS-konto och fixa fakturering
-- [ ] Skapa någon slags "plan" för miljön och få sign-off
-- [ ] Skapa miljön deklarativt via Cloudformation/CloudOps etc
+- [ ] Skapa miljön deklarativt via Cloudformation / Puppet manifest etc. 
+- [ ] Få upp monitorering
 
 ### Fysisk miljö
 - [ ] Se till att peter/gustav/malin stämmer av ang. SLL's VMWare-miljö
-- [ ] Ta kontroll över flera maskiner
-- [ ] Migrera funktionalitet från AWS-miljön. 
+- [ ] Ta kontroll över flera VMWare-miljön
+- [ ] Migrera funktionalitet från AWS-miljön
