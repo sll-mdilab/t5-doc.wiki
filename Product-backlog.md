@@ -3,6 +3,7 @@
 - [ ] Lösningsförslag för ett SLL-övergripande T5 system (XDS vs mesh vs single server etc.)
 - [ ] Överslag på datavolym på SLL-nivå
 - [ ] Avstämning med GRATTIS och URIPA
+- [ ] Testplan
 
 ### MTU - simulerad
 - [ ] Exempelfil från IHE
