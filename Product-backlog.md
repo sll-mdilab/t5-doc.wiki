@@ -6,9 +6,9 @@
 - [ ] Testplan
 
 ### MTU - simulerad
-- [ ] Exempelfil från IHE
+- [x] Exempelfil från IHE
 - [ ] Exempelfil från leverantörer (PCD-01 transaktioner)
-- [ ] Skapa exempelprogram som implementerar DOR
+- [x] Skapa exempelprogram som implementerar DOR
 
 ### MTU - helt ny
 - [ ] Integration mot provuppställd patientmonitorsystem
@@ -17,16 +17,17 @@
 ### MTU - legacy med adapter
 - [ ] Förslag samt POC kring hur patientidentifiering via ebox bör gå till (ex en webapp + korskopplingstabell?)
 - [ ] Legacy-MTU: Säkra en ventilator med RS232-utgång
-- [ ] Legacy-MTU: Säkra/köp en ebox. Behöver egentligen inte vara galvaniskt isolerad. 
+- [ ] Legacy-MTU: Säkra/köp en ebox. Behöver egentligen inte vara galvaniskt isolerad
 - [ ] Legacy-MTU: Skriv/köp drivrutin 
 - [ ] Legacy-MTU: Kontakta Capsuletech
 
 ### TFM-dataprocessor
 - [ ] Integrationsdokumentation. En wiki-sida/excelfil metoder hur data lämnas/hämtas - se målbildsdokument
-- [ ] Camel, taknisk validering och jämförelse med andra protokoll
+- [x] Camel, taknisk validering och jämförelse med andra protokoll
 - [x] Konfiguration av Apache Camel utifrån behov
 - [ ] Implementation av HL7v2-XML-konvertering
 - [ ] Valideringsschema för HL7-indata till T5
+- [ ] Utred mirth connect som alternativ integrationsplatform
 
 ### TFM-databas
 - [ ] Val av db-produkt
@@ -46,9 +47,9 @@
 - [ ] Monitor-integration mot HIS via PDQ
 
 ### Molnbaserad miljö
-- [ ] Sanity-check: AWS vs Azure vs DigitalOcean vs Rackspace
-- [ ] Skapa någon slags "plan" för miljön 
-- [ ] Registrera AWS-konto och fixa fakturering
+- [x] Sanity-check: AWS vs Azure vs DigitalOcean vs Rackspace
+- [x] Skapa någon slags "plan" för miljön 
+- [x] Registrera AWS-konto och fixa fakturering
 - [ ] Skapa miljön deklarativt via Cloudformation / Puppet manifest etc. 
 - [ ] Få upp monitorering
 
