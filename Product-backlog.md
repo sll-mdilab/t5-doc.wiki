@@ -27,7 +27,8 @@
 - [x] Konfiguration av Apache Camel utifrån behov
 - [ ] Implementation av HL7v2-XML-konvertering
 - [ ] Valideringsschema för HL7-indata till T5
-- [ ] Utred mirth connect som alternativ integrationsplatform
+- [ ] Enhetstestning för T5
+- [x] Utred mirth connect som alternativ integrationsplatform
 
 ### TFM-databas
 - [ ] Val av db-produkt
