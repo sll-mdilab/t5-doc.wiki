@@ -27,7 +27,7 @@
 - [x] Konfiguration av Apache Camel utifrån behov
 - [ ] Implementation av HL7v2-XML-konvertering
 - [ ] Valideringsschema för HL7-indata till T5
-- [ ] Enhetstestning för T5
+- [ ] Införa enhetstestning för T5
 - [ ] Utred om vi behöver stödja enhanced mode ACK vilket inte verkar stödjas fullt ut av HAPI
 - [x] Utred mirth connect som alternativ integrationsplatform
 
