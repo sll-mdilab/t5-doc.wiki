@@ -29,17 +29,38 @@ Download the git command line tools from [git-scm](http://git-scm.com/)
 
 Set up authentication to your github account, SSH is preferred: See [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
-Check out (clone) the project with git:
+## Projects
+T5 currently consists of 4 separate projects in 4 separate repositories .
 
+* t5 - The main t5 component which acts as an IHE Device Observation Consumer.
+* t5-fhir - A web application that speaks HL7 FHIR.
+* t5-commons - Contains classes that are used by both t5 and t5-fhir.
+* dor-driver - Simulates a medical device speaking HL7, acts as an IHE Device Observation Reporter.
+
+It's important that these projects are checked out into the same parent folder.
+
+Check out (clone) each project with git:
+
+    git clone git@github.com:ihe-labb/t5-commons.git
     git clone git@github.com:ihe-labb/t5.git
+    git clone git@github.com:ihe-labb/t5-fhir.git
+    git clone git@github.com:ihe-labb/dor-driver.git
 
-## Import the project into Eclipse
+## Import a project into Eclipse
+Note that you should build _t5-commons_ before _t5_ and _t5-fhir_.
+
 * In Eclipse, click _File -> Import_ and select _Gradle -> Gradle project_
-* Point out the directory which you cloned before using git (most likely called _t5_).
-* Select _t5_ in the list and click _Build model_.
+* Point out the directory which you cloned before using git .
+* Select _project_name_ in the list and click _Build model_.
 * In order to download all dependencies, right click on the project in package explorer and choose _Gradle - > Refresh All_
+* For _t5-commons_, you should do also the following to create a jar file for the other projects to use:
+** Right click on the project in package explorer and choose _Run as - > Gradle build_ (this will create another directory called t5-repo).
 
 ## Building
+
+
+These projects should all be 
+
 The program can be built in two ways:
 
 1. Automatically by Eclipse (this is by default done every time the java files are modified). Mostly sufficient during development.
