@@ -54,7 +54,7 @@ Note that you should build _t5-commons_ before _t5_ and _t5-fhir_.
 * Select _project_name_ in the list and click _Build model_.
 * In order to download all dependencies, right click on the project in package explorer and choose _Gradle - > Refresh All_
 * For _t5-commons_, you should do also the following to create a jar file for the other projects to use:
-** Right click on the project in package explorer and choose _Run as - > Gradle build_ (this will create another directory called t5-repo).
+    * Right click on the project in package explorer and choose _Run as - > Gradle build_ (this will create another directory called t5-repo).
 
 ## Building
 
