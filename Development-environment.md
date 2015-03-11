@@ -71,4 +71,5 @@ The program can be built in two ways:
 ### Manual testing
 One way to do manual testing is to use [HAPI Test panel](http://hl7api.sourceforge.net/hapi-testpanel./install.html)
 ### Unit testing
+Unit tests are located under the *.test-package under the test source folder. Right click on the package in eclipse an choose _Run As -> JUnit Test_ . Unit tests can also be run with gradle using the _build_ or _test_ tasks.
 ### Integration testing
