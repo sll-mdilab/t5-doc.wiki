@@ -5,7 +5,7 @@
 ### Query
     GET http://[hostname:port]/fhir/Patient?date=[date range]&_format=[json or xml]&_summary=true
 ### Example reply
-    	{
+    {
 	    "resourceType":"Bundle",
 	    "id":"1e3cf4ef-fe33-43a6-ae13-57d755772087",
 	    "published":"2015-03-26T16:34:37.953+00:00",
@@ -54,7 +54,7 @@
     http://[hostname:port]/fhir/Observation?subject=[patient id]&date=[date range]&_format=[json or xml]&_summary=true
 
 ### Example reply
-    	{
+     {
 	    "resourceType":"Bundle",
 	    "id":"1a67ab69-eeea-46d5-8d27-98d7e7775ecb",
 	    "published":"2015-03-26T16:34:37.353+00:00",
