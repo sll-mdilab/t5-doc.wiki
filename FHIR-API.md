@@ -75,29 +75,7 @@ Gives a list of partial Observation resource entries for a given patient and opt
 	            "name":"HAPI FHIR Server"
 	        }
 	    ],
-	    "entry":[
-	        {
-	            "title":"Observation 1e4736ad-53a1-4749-8bd8-fbe7b34dcb0e",
-	            "id":"http://ec2-52-16-141-18.eu-west-1.compute.amazonaws.com/fhir/Observation/1e4736ad-53a1-4749-8bd8-fbe7b34dcb0e",
-	            "link":[
-	                {
-	                    "rel":"self",
-	                    "href":"http://ec2-52-16-141-18.eu-west-1.compute.amazonaws.com/fhir/Observation/1e4736ad-53a1-4749-8bd8-fbe7b34dcb0e"
-	                }
-	            ],
-	            "published":"2015-03-26T16:34:37+00:00",
-	            "content":{
-	                "resourceType":"Observation",
-	                "name":{
-	                    "coding":[
-	                        {
-	                            "system":"MDC",
-	                            "code":"MDC_CUFF_PRESS"
-	                        }
-	                    ]
-	                }
-	            }
-	        },
+	    "entry": {
 	        {
 	            "title":"Observation d9c3ae23-8006-4b3c-a40b-2be457148615",
 	            "id":"http://ec2-52-16-141-18.eu-west-1.compute.amazonaws.com/fhir/Observation/d9c3ae23-8006-4b3c-a40b-2be457148615",
