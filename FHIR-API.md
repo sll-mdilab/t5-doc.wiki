@@ -49,7 +49,7 @@ Gives a summary of patients for which there are observations of any kind for the
 	}
 
 ## Get observations summary
-Gives a list of partial Observation resource entries for a given patient and optional date range. Each entry only contains the observation type (e. g heart rate) along with code system name and human readable description. Each observation type is only listed once. 
+Gives a list of partial Observation resource entries for a given patient and optional date range[date range](http://www.hl7.org/FHIR/search.html#date). Each entry only contains the observation type (e. g heart rate) along with code system name and human readable description. Each observation type is only listed once. 
 
 ### Query
     http://[hostname:port]/fhir/Observation?subject=[patient id]&date=[date range]&_format=[json or xml]&_summary=true
