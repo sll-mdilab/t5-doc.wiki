@@ -229,7 +229,7 @@ Significant fields here are
 * `name.coding.code` - A code representing the value type (e g. blood pressure, heart rate or oxygen saturation).
 * `valueQuantity.value` - The measured value itself.
 * `valueQuantity.code` - A code representing the unit of this value (e. g. pressure in kilo pascal).
-* `appliesDateTime - When the observation was made.
+* `appliesDateTime` - When the observation was made.
 * `subject.reference` - An identifier for the person for whom this value was taken (e.g. personal identification number).
 
 ### Reply
