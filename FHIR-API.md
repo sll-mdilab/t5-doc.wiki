@@ -1,5 +1,5 @@
 # FHIR API
-
+This page gives an overview of our implementation of the Hl7 FHIR interface. More details can be found at the [HL7 FHIR website](http://www.hl7.org/FHIR/). Particularily useful is the pages about [search](http://www.hl7.org/FHIR/search.html), [REST](http://www.hl7.org/FHIR/http.html) and [the Observation resource](http://www.hl7.org/FHIR/observation.html),
 ## Get patients summary
 Gives a summary of patients for which there are observations of any kind for the given date/time range.
 ### Query
@@ -49,7 +49,7 @@ Gives a summary of patients for which there are observations of any kind for the
 	}
 
 ## Get observations summary
-Gives a list of partial Observation resource entries for a given patient and optional date range[date range](http://www.hl7.org/FHIR/search.html#date). Each entry only contains the observation type (e. g heart rate) along with code system name and human readable description. Each observation type is only listed once. 
+Gives a list of partial Observation resource entries for a given patient and optional date range [date range](http://www.hl7.org/FHIR/search.html#date). Each entry only contains the observation type (e. g heart rate) along with code system name and human readable description. Each observation type is only listed once. 
 
 ### Query
     http://[hostname:port]/fhir/Observation?subject=[patient id]&date=[date range]&_format=[json or xml]&_summary=true
