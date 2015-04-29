@@ -199,6 +199,7 @@ This query returns a list of Observation resource entries for a given patient, o
     curl -X GET "http://thesis.ihelab.com/fhir/Observation?api_key=[API key]&subject=010101-2425&name=MDC_ECG_CARD_BEAT_RATE&_format=json&date=2015-03-28T11:59:00.000Z" -i
 
 ## Create Observation
+This query saves an Observation object on the server.
 ### Query
 
     POST http://[hostname:port]/fhir/Observation
@@ -224,6 +225,12 @@ This query returns a list of Observation resource entries for a given patient, o
             "reference":"010101-2425"
         }
     }
+Significant fields here are
+* `name.coding.code` - A code representing the value type (e g. blood pressure, heart rate or oxygen saturation).
+* `valueQuantity.value` - The measured value itself.
+* `valueQuantity.code` - A code representing the unit of this value (e. g. pressure in kilo pascal).
+* `appliesDateTime - When the observation was made.
+* `subject.reference` - An identifier for the person for whom this value was taken (e.g. personal identification number).
 
 ### Reply
 This request returns a 201 Created HTTP status upon success with a location header pointing to the newly created observation.
