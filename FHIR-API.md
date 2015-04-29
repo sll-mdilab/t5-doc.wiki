@@ -204,7 +204,7 @@ This query returns a list of Observation resource entries for a given patient, o
     POST http://[hostname:port]/fhir/Observation
     Content-Type: application/json+fhir
 
-        {
+    {
         "resourceType":"Observation",
         "name":{
             "coding":[
