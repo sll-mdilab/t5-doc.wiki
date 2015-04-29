@@ -195,3 +195,33 @@ This query returns a list of Observation resource entries for a given patient, o
 	        ...
 	    ]
 	}
+
+## Create Observation
+### Query
+
+    POST http://[hostname:port]/fhir/Observation
+    Content-Type: application/json+fhir
+
+        {
+        "resourceType":"Observation",
+        "name":{
+            "coding":[
+                {
+                    "system":"MDC",
+                    "code":"MDC_ECG_CARD_BEAT_RATE"
+                }
+            ]
+        },
+        "valueQuantity":{
+            "value":89.000000,
+            "code":"MDC_BEATS_MIN",
+            "system":"MDC"
+        },
+        "appliesDateTime":"2015-03-28T11:59:00.000Z",
+        "subject":{
+            "reference":"010101-2425"
+        }
+    }
+
+### Reply
+This request returns a 201 Created HTTP status upon success with a location header pointing to the newly created observation.
