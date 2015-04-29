@@ -195,6 +195,8 @@ This query returns a list of Observation resource entries for a given patient, o
 	        ...
 	    ]
 	}
+### Curl example
+    curl -X GET "http://thesis.ihelab.com/fhir/Observation?api_key=[API key]&subject=010101-2425&name=MDC_ECG_CARD_BEAT_RATE&_format=json&date=2015-03-28T11:59:00.000Z" -i
 
 ## Create Observation
 ### Query
@@ -225,3 +227,6 @@ This query returns a list of Observation resource entries for a given patient, o
 
 ### Reply
 This request returns a 201 Created HTTP status upon success with a location header pointing to the newly created observation.
+
+### Curl example
+    curl -X POST "http://thesis.ihelab.com/fhir/Observation?api_key=[API key]" --data @observation.json -H "Content-Type: application/json+fhir" -i
