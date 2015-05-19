@@ -293,6 +293,30 @@ Creation works in accordance with the FHIR specification.
 #### Curl example
     curl -X POST "http://fhir.ihelab.com/fhir/Device" --data @device.json -H "Content-Type: application/json+fhir" -i
 
+Where `device.json` is
+
+       {
+      "resourceType": "Device",
+      "id": "677984354",
+      "identifier": [
+        {
+          "system": "http://ihelab.com/devices/monitors/somemonitor/serial",
+          "value": "1234-5678-90AB-CDEF"
+        }
+      ],
+      "type": {
+        "coding": [
+          {
+            "system": "http://ihelab.com/devices",
+            "code": "supermonitor99",
+            "display": "A very good patient monitor."
+          }
+        ]
+      },
+      "manufacturer": "IHELAB Devices, AB",
+      "model": "Super Monitor 2015"
+    }
+
 ### Search
 Currently no search parameters are supported.
 
