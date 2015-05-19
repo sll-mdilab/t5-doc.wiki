@@ -272,3 +272,32 @@ Wildcard (*) is supported for both of these parameters.
 
 #### Curl example
     curl "http://fhir.ihelab.com/fhir/Patient?_format=json&name=*ilsson&identifier=19*"
+
+## Device resource
+
+### Read
+Reading works in accordance with the FHIR specification. Inventory-id is used as resource id and unique device identifier is stored in the identifier-field.
+
+#### Query
+    GET http://[hostname:port]/fhir/Device/[resource id]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Device/644567465487?_format=json"
+
+### Create
+Creation works in accordance with the FHIR specification.
+
+#### Query
+    POST http://[hostname:port]/fhir/Device
+
+#### Curl example
+    curl -X POST "http://fhir.ihelab.com/fhir/Device" --data @device.json -H "Content-Type: application/json+fhir" -i
+
+### Search
+Currently no search parameters are supported.
+
+#### Query
+    GET http://[hostname:port]/fhir/Device
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Device?_format=json"
