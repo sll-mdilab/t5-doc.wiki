@@ -254,11 +254,18 @@ Creation works in accordance with the FHIR specification.
 #### Query
     POST http://[hostname:port]/fhir/Patient
 
+#### Curl example
+    curl -X POST "http://fhir.ihelab.com/fhir/Patient" --data @patient.json -H "Content-Type: application/json+fhir" -i
+
 ### Search
-Supported search parameters are
+Supported search parameters are:
 * name
 * identifier
-Wildcard (*) is supported for both these parameters
+
+Wildcard (*) is supported for both of these parameters.
 
 #### Query
     GET http://[hostname:port]/fhir/Patient?[parameter]=[value]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Patient?_format=json&name=*ilsson&identifier=19*"
