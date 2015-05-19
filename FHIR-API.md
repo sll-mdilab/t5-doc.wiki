@@ -243,10 +243,13 @@ This request returns a 201 Created HTTP status upon success with a location head
 ## Patient resource
 
 ### Read
-Reading works in accordance with the FHIR specification.
+Reading works in accordance with the FHIR specification. Note that Swedish personal identity number is used for both resource id and in the identifier field.
 
 #### Query
     GET http://[hostname:port]/fhir/Patient/[resource id]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Patient/19151515-1516?_format=json"
 
 ### Create
 Creation works in accordance with the FHIR specification.
