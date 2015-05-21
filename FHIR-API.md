@@ -325,3 +325,34 @@ Currently no search parameters are supported.
 
 #### Curl example
     curl "http://fhir.ihelab.com/fhir/Device?_format=json"
+
+## Encounter resource
+
+### Read
+Reading works in accordance with the FHIR specification.
+
+#### Query
+    GET http://[hostname:port]/fhir/Encounter/[resource id]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Encounter/erh4rh4ew5487456?_format=json"
+
+### Update
+Updating works in accordance with the FHIR specification.
+
+#### Query
+    PUT http://[hostname:port]/fhir/Encounter/[resource id]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Encounter/erh4rh4ew5487456?_format=json"
+
+### Search
+Either of these parameters are allowed (but not in combination):
+* patient.identifier
+* status
+
+#### Query
+    GET http://[hostname:port]/fhir/Encounter?[parameter]=value
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Encounter?status=in-progress"
