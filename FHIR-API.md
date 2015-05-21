@@ -337,6 +337,15 @@ Reading works in accordance with the FHIR specification.
 #### Curl example
     curl "http://fhir.ihelab.com/fhir/Encounter/erh4rh4ew5487456?_format=json"
 
+### Create
+Creation works in accordance with the FHIR specification.
+
+#### Query
+    POST http://[hostname:port]/fhir/Encounter
+
+#### Curl example
+    curl -X POST "http://fhir.ihelab.com/fhir/Encounter" --data @encounter.json -H "Content-Type: application/json+fhir" -i
+
 ### Update
 Updating works in accordance with the FHIR specification.
 
@@ -344,7 +353,7 @@ Updating works in accordance with the FHIR specification.
     PUT http://[hostname:port]/fhir/Encounter/[resource id]
 
 #### Curl example
-    curl "http://fhir.ihelab.com/fhir/Encounter/erh4rh4ew5487456?_format=json"
+    curl -X PUT "http://fhir.ihelab.com/fhir/Encounter/ag73e6ge8g48" --data @encounter.json -H "Content-Type: application/json+fhir" -i
 
 ### Search
 Either of these parameters are allowed (but not in combination):
