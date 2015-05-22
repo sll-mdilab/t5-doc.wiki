@@ -356,7 +356,7 @@ Updating works in accordance with the FHIR specification.
     curl -X PUT "http://fhir.ihelab.com/fhir/Encounter/ag73e6ge8g48" --data @encounter.json -H "Content-Type: application/json+fhir" -i
 
 ### Search
-Either of these parameters are allowed (but not in combination):
+Any of these parameters are allowed:
 * patient.identifier
 * status
 
