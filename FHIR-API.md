@@ -365,3 +365,55 @@ Any of these parameters are allowed:
 
 #### Curl example
     curl "http://fhir.ihelab.com/fhir/Encounter?status=in-progress"
+
+## Practitioner resource
+
+### Read
+Reading works in accordance with the FHIR specification.
+
+#### Query
+    GET http://[hostname:port]/fhir/Practitioner/[resource id]
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Practitioner/19121212-1212?_format=json"
+
+### Create
+Creation works in accordance with the FHIR specification.
+
+#### Query
+    POST http://[hostname:port]/fhir/Practitioner
+
+#### Curl example
+    curl -X POST "http://fhir.ihelab.com/fhir/Practitioner" --data @practitioner.json -H "Content-Type: application/json+fhir" -i
+
+Where `practitioner.json` contains
+
+
+    {
+      "resourceType": "Practitioner",
+      "id": "19121212-1212",
+      "identifier": [
+        {
+          "value": "19121212-1212"
+        }
+      ],
+      "name": {
+        "use": "usual",
+        "text": "Adam Bertilsson"
+      },
+      "gender": "male",
+      "birthDate": "1912-12-12",
+      "practitionerRole": [
+        {
+          "role": {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "224565004",
+                "display": "Renal nurse"
+              }
+            ]
+          }
+        }
+      ]
+    }
