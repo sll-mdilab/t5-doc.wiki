@@ -417,3 +417,14 @@ Where `practitioner.json` contains
         }
       ]
     }
+
+### Update
+Updating works in accordance with the FHIR specification.
+
+#### Query
+    PUT http://[hostname:port]/fhir/Practitioner/[resource id]
+
+#### Curl example
+    curl -X PUT "http://fhir.ihelab.com/fhir/Practitioner/19121212-1212" --data @practitioner.json -H "Content-Type: application/json+fhir" -i
+
+Where practitioner.json is the same as for creation.
