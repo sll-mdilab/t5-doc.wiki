@@ -325,7 +325,7 @@ Where `device.json` is
     }
 
 ### Search
-Currently no search parameters are supported.
+Currently, no search parameters are supported for this resource.
 
 #### Query
     GET http://[hostname:port]/fhir/Device
@@ -383,6 +383,15 @@ Reading works in accordance with the FHIR specification.
 
 #### Curl example
     curl "http://fhir.ihelab.com/fhir/Practitioner/19121212-1212?_format=json"
+
+### Search
+Currently, no search parameters are supported for this resource.
+
+#### Query
+    GET http://[hostname:port]/fhir/Practitioner?[parameter]=value
+
+#### Curl example
+    curl "http://fhir.ihelab.com/fhir/Practitioner"
 
 ### Create
 Creation works in accordance with the FHIR specification.
