@@ -434,4 +434,4 @@ Updating works in accordance with the FHIR specification.
 #### Curl example
     curl -X PUT "http://fhir.ihelab.com/fhir/Practitioner/19121212-1212" --data @practitioner.json -H "Content-Type: application/json+fhir" -i
 
-Where practitioner.json is the same as for creation.
+Where practitioner.json is the same as in the example for creation.
