@@ -2,10 +2,12 @@
 This page gives an overview of our partial implementation of the Hl7 FHIR interface. More details can be found at the [HL7 FHIR website](http://www.hl7.org/FHIR/). Particularily useful is the pages about [search](http://www.hl7.org/FHIR/search.html), [REST](http://www.hl7.org/FHIR/http.html) and the different [resources](http://www.hl7.org/fhir/2015May/resourcelist.html). Below, we list which FHIR-resources are implemented and which features (particularly search parameters) are supported.
 
 ## Observation resource
+
 ### Get patients summary
 Gives a summary of patients for which there are observations of any kind for the given date/time range.
 #### Query
     GET http://[hostname:port]/fhir/Patient?date=[date range]&_format=[json or xml]&_summary=true
+
 #### Example reply
     {
 	    "resourceType":"Bundle",
@@ -106,7 +108,8 @@ Gives a list of partial Observation resource entries for a given patient and opt
 	}
 
 ### Get observations
-This query returns a list of Observation resource entries for a given patient, observation type (e. g heart rate) and optional date range. Each entry contains a measured value and a timestamp for when the measurement was taken. 
+This query returns a list of Observation resource entries for a given patient, observation type (e. g heart rate) and optional date range. Each entry contains a measured value and a timestamp for when the measurement was taken.
+ 
 #### Query
     GET http://[hostname:port]/fhir/Observation?subject=[patient id]&date=[date range]&_format=[json or xml]
 
@@ -197,8 +200,9 @@ This query returns a list of Observation resource entries for a given patient, o
 	        ...
 	    ]
 	}
+
 #### Curl example
-    curl -X GET "http://thesis.ihelab.com/fhir/Observation?api_key=[API key]&subject=010101-2425&name=MDC_ECG_CARD_BEAT_RATE&_format=json&date=2015-03-28T11:59:00.000Z" -i
+    curl -X GET "http://fhir.ihelab.com/fhir/Observation?api_key=[API key]&subject=010101-2425&name=MDC_ECG_CARD_BEAT_RATE&_format=json&date=2015-03-28T11:59:00.000Z" -i
 
 ### Create Observation
 This query saves an Observation object on the server.
@@ -238,7 +242,7 @@ Significant fields here are
 This request returns a 201 Created HTTP status upon success with a location header pointing to the newly created observation.
 
 #### Curl example
-    curl -X POST "http://thesis.ihelab.com/fhir/Observation?api_key=[API key]" --data @observation.json -H "Content-Type: application/json+fhir" -i
+    curl -X POST "http://fhir.ihelab.com/fhir/Observation?api_key=[API key]" --data @observation.json -H "Content-Type: application/json+fhir" -i
 
 ## Patient resource
 
