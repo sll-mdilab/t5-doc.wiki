@@ -1,6 +1,9 @@
 # FHIR API
 This page gives an overview of our partial implementation of the Hl7 FHIR interface. More details can be found at the [HL7 FHIR website](http://www.hl7.org/FHIR/). Particularily useful is the pages about [search](http://www.hl7.org/FHIR/search.html), [REST](http://www.hl7.org/FHIR/http.html) and the different [resources](http://www.hl7.org/fhir/2015May/resourcelist.html). Below, we list which FHIR-resources are implemented and which features (particularly search parameters) are supported.
 
+## Authentication
+If enabled on the specific server instance, authentication is performed by [Basic access authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) on each call where the username is "user" and the password is an API key.
+
 ## Observation resource
 
 ### Get patients summary
