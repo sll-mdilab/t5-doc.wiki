@@ -30,12 +30,13 @@ Download the git command line tools from [git-scm](http://git-scm.com/)
 Set up authentication to your github account, SSH is preferred: See [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 ## Projects
-T5 currently consists of 4 separate projects in 4 separate repositories .
+T5 currently consists of 5 separate projects in 4 separate repositories .
 
 * t5 - The main t5 component which acts as an IHE Device Observation Consumer.
 * t5-fhir - A web application that speaks HL7 FHIR.
 * t5-commons - Contains classes that are used by both t5 and t5-fhir.
 * dor-driver - Simulates a medical device speaking HL7, acts as an IHE Device Observation Reporter.
+* t5-pid-xref-manager - Patient identification cross reference with devices
 
 It's important that these projects are checked out into the same parent folder.
 
@@ -45,6 +46,7 @@ Check out (clone) each project with git:
     git clone git@github.com:ihe-labb/t5.git
     git clone git@github.com:ihe-labb/t5-fhir.git
     git clone git@github.com:ihe-labb/dor-driver.git
+    git clone git@github.com:ihe-labb/t5-pid-xref-manager.git
 
 ## Import a project into Eclipse
 Note that you should build _t5-commons_ before _t5_ and _t5-fhir_.
