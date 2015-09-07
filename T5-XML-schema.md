@@ -18,4 +18,4 @@ Beside of the semantic objective, there is a technical one. While the messages a
 The PCD messages are defined in [IHE technical framework PCD profile](http://ihe.net/uploadedFiles/Documents/PCD/IHE_PCD_TF_Vol3.pdf).
 The core part of the semantic specification consists of Device Containment Tree representation, so that each observation is mappable in appropriate level to the device.  
 ## Detailed description
-This is provided as an hyperlinked [PDF](document)
+This is provided as an hyperlinked [PDF document](https://github.com/ihelab/t5/blob/master/src/main/resources/t5_xml.pdf)
