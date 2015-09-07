@@ -12,7 +12,7 @@ represent the unit of the observation measurement (need to dig deep into HL7 spe
     `<Unit codingSystemName="MDC" id="263442">MDC_DIM_MILLI_M</Unit>`
 `</Observation>`
 
-Beside of the semantic objective, the is a technical one. While the messages are arriving based on timestamps of the multiple observations, the client most often need to post a query that fetches trend data of one single observation type. Thus the query need to join across multiple messages in a efficient manner, without specific database schema design to facilitate this need. 
+Beside of the semantic objective, there is a technical one. While the messages are arriving based on timestamps of the multiple observations, the client most often need to issue a query that fetches trend data of one single observation type. Thus the query need to join across multiple messages in an efficient manner, without specific database schema design to facilitate this need. 
 
 ## Overview 
 The PCD messages are defined in [IHE technical framework PCD profile](http://ihe.net/uploadedFiles/Documents/PCD/IHE_PCD_TF_Vol3.pdf).
