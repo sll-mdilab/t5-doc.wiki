@@ -3,10 +3,14 @@
 There is 1-1 mapping between HL7 v.2 segment based serialization and XML serialization. However in case of PCD messages important information is encoded in individual fields of the segments and thus not querible directly using the means of XML. The objective of T5 XML is to make this information explicit for data clients. Also, the semantics in HL7 v2 XML is totally hidden, and the client must do the decoding to figure out that that for example an XML element
 
 `<OBX.6>`
-`<CE.1>ml</CE.1>`
+`<CE.1>MDC_DIM_MILLI_M</CE.1>`
 `</OBX.6>`
 
-represent the unit of the observation measurement.
+represent the unit of the observation measurement, whereas the same data element according to T5 XML is
+
+`<Observation>`
+    `<Unit codingSystemName="MDC" id="263442">MDC_DIM_MILLI_M</Unit>`
+`</Observation>`
 
 Beside of the semantic objective, the is a technical one. While the messages are arriving based on timestamps of the multiple observations, the client most often need to post a query that fetches trend data of one single observation type. Thus the query need to join across multiple messages in a efficient manner, without specific database schema design to facilitate this need. 
 
