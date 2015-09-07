@@ -1,1 +1,1 @@
-T5 XML schema is designed to reprsenent the HL7 messasges from pacient care devices (PCD) as XML documents. These documents are are then saved in a XML database providing that PCD data can be queried accross all messages using JQuery and XPath.
+T5 XML schema is designed to reprsenent the HL7 messasges from patient care devices (PCD) as XML documents. These documents are are then saved in a XML database providing that PCD data can be queried accross all messages using JQuery and XPath.
