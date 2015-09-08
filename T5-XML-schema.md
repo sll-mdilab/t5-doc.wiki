@@ -27,8 +27,8 @@ or at any context - up to the client
 
     let $obs := doc()/PCD_01_Message/Patient_Result[//Patient/Identifier = $pid]/Order_Observations/../Observation[Timestamp >= $timeFrom and Timestamp <= $timeUntil][ObsIdentifier = $obs_type]
 
-The schema defines explicit XML elements for semnatic concepts that the HL7 message defines, such as Patient, Visit, Order, Equipment, Observation, Value, Unit, Sending Application, Sending Facility, Timestamp, Body Site, Status (see details for completeness). 
-Timestamps that originally might have been given at higher level are derived and explicitly set for each observation.
+The schema defines explicit XML elements for semnatic concepts that the HL7 message defines, such as _Patient, Visit, Order, Equipment, Observation, Value, Unit, Sending Application, Sending Facility, Timestamp, Body Site, Status_ (see details for completeness). 
+Timestamps that originally might have been given at higher level are derived and explicitly set for each observation. So that the clients can directly filter observations by they timestamps.
 
 **Note!** T5 XML schema is not complete  and does contain entire HL7 v2 XML nor PCD semantic profile. It has the elements and attribute that were required for functionality of T5. 
 
