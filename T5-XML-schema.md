@@ -30,7 +30,7 @@ or at any context - up to the client
 The schema defines explicit XML elements for semnatic concepts that the HL7 message defines, such as _Patient, Visit, Order, Equipment, Observation, Value, Unit, Sending Application, Sending Facility, Timestamp, Body Site, Status_ (see details for completeness). 
 Timestamps that originally might have been given at higher level are derived and explicitly set for each observation. So that the clients can directly filter observations by they timestamps.
 
-**Note!** T5 XML schema is not complete  and does contain entire HL7 v2 XML nor PCD semantic profile. It has the elements and attribute that were required for functionality of T5. 
+**Note!** T5 XML schema is not complete  and does not contain entire HL7 v2 XML nor PCD semantic profile. It has the elements and attributes that were required for functionality of T5. 
 
 ## Detailed description
 This is provided as an hyperlinked [PDF document](https://github.com/ihelab/t5/raw/05ae627a6df73cedd2537adc5f0da1feef9f57c6/src/main/resources/t5_xml.pdf)
