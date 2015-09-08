@@ -19,7 +19,18 @@ The PCD messages are defined in [IHE technical framework PCD profile](http://ihe
 The core part of the semantic specification consists of Device Containment Tree representation, so that each observation is mappable in an appropriate level to the device.  
 ![ISO/IEEE containment tree](https://github.com/ihelab/t5/blob/master/src/main/resources/img/ContainmentTree.png)
 The T5 XML schema defines tree structure that follows the containment and maps observations at their intended context woith regards to Metric, Channel, Virtual Device or Medical System. 
+This allows to address observations at exact context
 
+    let $obs := doc()/PCD_01_Message/Patient_Result[//Patient/Identifier= $pid]/Order_Observations/MDS/VMD/CHAN/Metric/Observation[Timestamp >= $timeFrom and Timestamp <= $timeUntil][ObsIdentifier = $obs_type]
+
+or at any context - up to the client
+
+    let $obs := doc()/PCD_01_Message/Patient_Result[//Patient/Identifier = $pid]/Order_Observations/../Observation[Timestamp >= $timeFrom and Timestamp <= $timeUntil][ObsIdentifier = $obs_type]
+
+The schema defines explicit XML elements for semnatic concepts that the HL7 message defines, such as Patient, Visit, Order, Equipment, Observation, Value, Unit, Sending Application, Sending Facility, Timestamp, Body Site, Status (see details for completeness). 
+Timestamps that originally might have been given at higher level are derived and explicitly set for each observation.
+
+**Note!** T5 XML schema is not complete  and does contain entire HL7 v2 XML nor PCD semantic profile. It has the elements and attribute that were required for functionality of T5. 
 
 ## Detailed description
 This is provided as an hyperlinked [PDF document](https://github.com/ihelab/t5/raw/05ae627a6df73cedd2537adc5f0da1feef9f57c6/src/main/resources/t5_xml.pdf)
