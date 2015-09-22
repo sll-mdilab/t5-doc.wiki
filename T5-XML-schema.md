@@ -35,4 +35,4 @@ Timestamps that originally might have been given at higher level are derived and
 
 ## Detailed description
 This is provided as an hyperlinked [PDF document]
-(https://github.com/ihelab/t5/raw/master/src/main/resources/t5_xml.pdf)
+(https://github.com/sll-mdilab/t5-doc/raw/master/src/main/resources/t5_xml.pdf)
